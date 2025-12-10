@@ -1,6 +1,6 @@
 # Todo Task Manager
 
-A beautiful, box-style command-line task manager built with Python. Features a colorized menu interface with Unicode box-drawing characters for a modern terminal experience.
+A  command-line task manager built with Python. Features a colorized menu interface with Unicode box-drawing characters for a modern terminal experience.
 
 ```
 ┌─────────────────────────────────────────────────────┐
